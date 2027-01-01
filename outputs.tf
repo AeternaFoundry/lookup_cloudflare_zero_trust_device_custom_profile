@@ -22,6 +22,10 @@ output "zero_trust_device_custom_profile_lookup_auto_connect" {
   description = "Map of auto_connect values across all zero_trust_device_custom_profile_lookup, keyed the same as var.zero_trust_device_custom_profile_lookup except keys with no auto_connect are omitted"
   value       = { for k, v in data.cloudflare_zero_trust_device_custom_profile.zero_trust_device_custom_profile_lookup : k => v.auto_connect if v.auto_connect != null }
 }
+output "zero_trust_device_custom_profile_lookup_browser_extension_config" {
+  description = "Map of browser_extension_config values across all zero_trust_device_custom_profile_lookup, keyed the same as var.zero_trust_device_custom_profile_lookup except keys with no browser_extension_config are omitted"
+  value       = { for k, v in data.cloudflare_zero_trust_device_custom_profile.zero_trust_device_custom_profile_lookup : k => v.browser_extension_config if v.browser_extension_config != null && length(v.browser_extension_config) > 0 }
+}
 output "zero_trust_device_custom_profile_lookup_captive_portal" {
   description = "Map of captive_portal values across all zero_trust_device_custom_profile_lookup, keyed the same as var.zero_trust_device_custom_profile_lookup except keys with no captive_portal are omitted"
   value       = { for k, v in data.cloudflare_zero_trust_device_custom_profile.zero_trust_device_custom_profile_lookup : k => v.captive_portal if v.captive_portal != null }
@@ -58,6 +62,10 @@ output "zero_trust_device_custom_profile_lookup_fallback_domains" {
   description = "Map of fallback_domains values across all zero_trust_device_custom_profile_lookup, keyed the same as var.zero_trust_device_custom_profile_lookup except keys with no fallback_domains are omitted"
   value       = { for k, v in data.cloudflare_zero_trust_device_custom_profile.zero_trust_device_custom_profile_lookup : k => v.fallback_domains if v.fallback_domains != null && length(v.fallback_domains) > 0 }
 }
+output "zero_trust_device_custom_profile_lookup_filter" {
+  description = "Map of filter values across all zero_trust_device_custom_profile_lookup, keyed the same as var.zero_trust_device_custom_profile_lookup except keys with no filter are omitted"
+  value       = { for k, v in data.cloudflare_zero_trust_device_custom_profile.zero_trust_device_custom_profile_lookup : k => v.filter if v.filter != null && length(v.filter) > 0 }
+}
 output "zero_trust_device_custom_profile_lookup_gateway_unique_id" {
   description = "Map of gateway_unique_id values across all zero_trust_device_custom_profile_lookup, keyed the same as var.zero_trust_device_custom_profile_lookup except keys with no gateway_unique_id are omitted"
   value       = { for k, v in data.cloudflare_zero_trust_device_custom_profile.zero_trust_device_custom_profile_lookup : k => v.gateway_unique_id if v.gateway_unique_id != null && length(v.gateway_unique_id) > 0 }
@@ -90,6 +98,10 @@ output "zero_trust_device_custom_profile_lookup_precedence" {
   description = "Map of precedence values across all zero_trust_device_custom_profile_lookup, keyed the same as var.zero_trust_device_custom_profile_lookup except keys with no precedence are omitted"
   value       = { for k, v in data.cloudflare_zero_trust_device_custom_profile.zero_trust_device_custom_profile_lookup : k => v.precedence if v.precedence != null }
 }
+output "zero_trust_device_custom_profile_lookup_profile_type" {
+  description = "Map of profile_type values across all zero_trust_device_custom_profile_lookup, keyed the same as var.zero_trust_device_custom_profile_lookup except keys with no profile_type are omitted"
+  value       = { for k, v in data.cloudflare_zero_trust_device_custom_profile.zero_trust_device_custom_profile_lookup : k => v.profile_type if v.profile_type != null && length(v.profile_type) > 0 }
+}
 output "zero_trust_device_custom_profile_lookup_register_interface_ip_with_dns" {
   description = "Map of register_interface_ip_with_dns values across all zero_trust_device_custom_profile_lookup, keyed the same as var.zero_trust_device_custom_profile_lookup except keys with no register_interface_ip_with_dns are omitted"
   value       = { for k, v in data.cloudflare_zero_trust_device_custom_profile.zero_trust_device_custom_profile_lookup : k => v.register_interface_ip_with_dns if v.register_interface_ip_with_dns != null }
@@ -117,6 +129,10 @@ output "zero_trust_device_custom_profile_lookup_target_tests" {
 output "zero_trust_device_custom_profile_lookup_tunnel_protocol" {
   description = "Map of tunnel_protocol values across all zero_trust_device_custom_profile_lookup, keyed the same as var.zero_trust_device_custom_profile_lookup except keys with no tunnel_protocol are omitted"
   value       = { for k, v in data.cloudflare_zero_trust_device_custom_profile.zero_trust_device_custom_profile_lookup : k => v.tunnel_protocol if v.tunnel_protocol != null && length(v.tunnel_protocol) > 0 }
+}
+output "zero_trust_device_custom_profile_lookup_uninstall_protection" {
+  description = "Map of uninstall_protection values across all zero_trust_device_custom_profile_lookup, keyed the same as var.zero_trust_device_custom_profile_lookup except keys with no uninstall_protection are omitted"
+  value       = { for k, v in data.cloudflare_zero_trust_device_custom_profile.zero_trust_device_custom_profile_lookup : k => v.uninstall_protection if v.uninstall_protection != null }
 }
 output "zero_trust_device_custom_profile_lookup_virtual_networks" {
   description = "Map of virtual_networks values across all zero_trust_device_custom_profile_lookup, keyed the same as var.zero_trust_device_custom_profile_lookup except keys with no virtual_networks are omitted"
